@@ -1,0 +1,9 @@
+<decoder name="wealthapp">
+  <program_name>^WealthApp$</program_name>
+</decoder>
+
+<decoder name="wealthapp-transaction">
+  <parent>wealthapp</parent>
+  <regex>User '(\w+)' attempted unauthorized transfer of \S+ from IP '(\d+.\d+.\d+.\d+)'</regex>
+  <order>account_user,source_ip</order>
+</decoder>
